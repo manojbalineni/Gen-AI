@@ -1,125 +1,164 @@
-# 🧠 Gen-AI Learning Journey
+# Gen-AI Learning Repository
 
-This repo tracks my path to learning **Generative AI**, starting with Python fundamentals and moving through data analysis, databases, statistics and feature engineering.
-It holds my notes, code examples, practice exercises and projects for each topic.
+A hands-on learning workspace for building a strong foundation in Python, data analysis, databases, visualization, statistics, feature engineering, Streamlit, and small applied projects.
 
----
+The repository contains Jupyter notebooks, Python scripts, datasets, database examples, and an end-to-end document management application built with Streamlit.
 
-## 📌 About
+## Learning Path
 
-Generative AI is built on strong foundations in **programming, data handling, statistics and machine learning**.
-I'm covering these step by step, one topic at a time, before moving on to advanced Gen-AI concepts.
+| Module | Focus | Materials |
+| --- | --- | --- |
+| 01 | Python fundamentals | [Notebooks](./01_Python) |
+| 02 | Object-oriented Python | [Notebooks](./02_Python_OOPS) |
+| 03 | NumPy and vectorized computing | [Notebooks](./03_Numpy) |
+| 04 | Pandas and tabular data analysis | [Notebooks](./04_Pandas) |
+| 05 | Matplotlib and Seaborn | [Notebooks](./05_Data_Visualisation) |
+| 06 | SQLite and MongoDB | [Notebooks](./06_Database) |
+| 07 | Streamlit applications | [Applications](./07_Streamlit) |
+| 08 | Smart PDF document manager | [Project](./08_Project/doc-management) |
+| 09 | Statistics and probability | [Notebooks](./09_Statistics) |
+| 10 | Feature engineering | [Notebooks](./10_Feature_Engineering) |
 
----
+## Featured Project: Smart PDF Document Manager
 
-## 🗺️ Learning Roadmap
+The project in [`08_Project/doc-management`](./08_Project/doc-management) is a Streamlit application for organizing PDF documents.
 
-| #   | Topic               | Status       | Folder                                               |
-| --- | ------------------- | ------------ | ---------------------------------------------------- |
-| 01  | Python              | ✅ Completed | [`01_Python`](./01_Python)                           |
-| 02  | Python OOPS         | ✅ Completed | [`02_Python_OOPS`](./02_Python_OOPS)                 |
-| 03  | NumPy               | ✅ Completed | [`03_Numpy`](./03_Numpy)                             |
-| 04  | Pandas              | ✅ Completed | [`04_Pandas`](./04_Pandas)                           |
-| 05  | Data Visualisation  | ✅ Completed | [`05_Data_Visualisation`](./05_Data_Visualisation)   |
-| 06  | Database            | ✅ Completed | [`06_Database`](./06_Database)                       |
-| 07  | Streamlit           | ✅ Completed | [`07_Streamlit`](./07_Streamlit)                     |
-| 08  | Project             | ✅ Completed | [`08_Project`](./08_Project)                         |
-| 09  | Statistics          | ✅ Completed | [`09_Statistics`](./09_Statistics)                   |
-| 10  | Feature Engineering | ✅ Completed | [`10_Feature_Engineering`](./10_Feature_Engineering) |
-| 11  | _Coming soon..._    | ⏳ Planned   | —                                                    |
+**Features**
 
-**Legend:** ✅ Completed · 🚧 In Progress · ⏳ Planned
+- Upload PDF files
+- Store document metadata and tags
+- Search documents by tag or lecture date
+- Generate PDF thumbnails
+- Convert PDF pages into viewable images
+- Track page visits and reading progress
+- Use SQLite for document and analytics storage
 
----
-
-## 📂 Repository Structure
-
+```text
+08_Project/doc-management/
+├── app/
+│   └── main.py          # Streamlit interface
+├── core/
+│   ├── analytics.py     # Page analytics
+│   ├── file_manager.py  # PDF storage
+│   ├── models.py        # Document model
+│   ├── reader.py        # PDF-to-image conversion
+│   ├── services.py      # Business logic
+│   └── thumbnail.py     # Thumbnail generation
+├── db/
+│   ├── database.py      # SQLite initialization
+│   └── repository.py    # Database operations
+├── data/
+│   └── documents.db     # SQLite database
+└── storage/
+    ├── pdfs/            # Uploaded PDFs and rendered pages
+    └── thumbnails/      # Generated thumbnails
 ```
+
+## Repository Structure
+
+```text
 Gen-AI/
-├── .vscode/                    # VS Code workspace settings
-├── 01_Python/                  # Python fundamentals
-├── 02_Python_OOPS/             # Object-Oriented Programming in Python
-├── 03_Numpy/                   # NumPy arrays and numerical computing
-├── 04_Pandas/                  # Pandas for data analysis
-├── 05_Data_Visualisation/      # Matplotlib and Seaborn plots
-├── 06_Database/                # SQLite and MongoDB with Python
-├── 07_Streamlit/               # Building simple web apps with Streamlit
-├── 08_Project/                 # Document management app (Streamlit + SQLite)
-├── 09_Statistics/              # Descriptive statistics and distributions
-├── 10_Feature_Engineering/     # Missing data, outliers, scaling, encoding
-├── datasets/                   # Datasets used in the notebooks
+├── 01_Python/
+├── 02_Python_OOPS/
+├── 03_Numpy/
+├── 04_Pandas/
+├── 05_Data_Visualisation/
+├── 06_Database/
+├── 07_Streamlit/
+├── 08_Project/
+├── 09_Statistics/
+├── 10_Feature_Engineering/
+├── datasets/
+│   └── house-prices-advanced-regression-techniques/
 └── README.md
 ```
 
-## ✅ Progress Tracker
+## Technologies
 
-### Completed
+- Python
+- Jupyter Notebook
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Streamlit
+- SQLite
+- MongoDB
+- PyMuPDF
 
-- [x] **01 – Python**: syntax, data types, control flow, functions, and core concepts
-- [x] **02 – Python OOPS**: classes, objects, inheritance, encapsulation, polymorphism
-- [x] **03 – NumPy**: arrays, indexing, slicing, broadcasting, vectorized operations
-- [x] **04 – Pandas**: Series, DataFrames, data cleaning, filtering, groupby, merging
+## Getting Started
 
-### Upcoming
-
-- [ ] 05 – Data Visualization (Matplotlib, Seaborn)
-- [ ] 06 – Machine Learning basics (Scikit-learn)
-- [ ] 07 – Deep Learning fundamentals
-- [ ] 08 – NLP basics
-- [ ] 09 – Transformers and LLM fundamentals
-- [ ] 10 – Prompt Engineering
-- [ ] 11 – Embeddings and Vector Databases
-- [ ] 12 – Retrieval-Augmented Generation (RAG)
-- [ ] 13 – LangChain / LlamaIndex
-- [ ] 14 – AI Agents and Tool Calling
-- [ ] 15 – Building and deploying Gen AI apps
-
-## 📝 What I've Learned So Far
-
-**Python**
-
-- Variables, data types, operators, conditionals, and loops
-- Functions, modules, and file handling
-
-**Python OOPS**
-
-- Classes and objects, constructors, and methods
-- Inheritance, polymorphism, encapsulation, and abstraction
-
-**NumPy**
-
-- Creating and reshaping n-dimensional arrays
-- Fast numerical operations with vectorization and broadcasting
-
-**Pandas**
-
-- Loading and inspecting datasets (CSV, Excel)
-- Handling missing and duplicate data
-- Aggregation, grouping, sorting, and merging
-
-## 🧰 Tech Stack
-
-- **Language:** Python 3.x
-- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Streamlit
-- **Tools:** VS Code, Jupyter Notebook, SQL
-
----
-
-## 🚀 Getting Started
+### 1. Clone the repository
 
 ```bash
-# Clone the repo
 git clone https://github.com/manojbalineni/Gen-AI.git
 cd Gen-AI
-
-# Create a virtual environment
-python -m venv venv
-source venv/bin/activate      # On Windows: venv\Scripts\activate
-
-# Install the main libraries
-pip install numpy pandas matplotlib seaborn streamlit jupyter
 ```
 
----
+### 2. Create a virtual environment
 
-> _"Learning one step at a time."_ 🌱
+**macOS or Linux**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**Windows**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install the core dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install jupyter notebook numpy pandas matplotlib seaborn streamlit pymupdf
+```
+
+Additional libraries used by individual notebooks or examples may need to be installed separately.
+
+### 4. Launch Jupyter
+
+```bash
+jupyter notebook
+```
+
+Open a notebook from any numbered module to follow the examples and exercises.
+
+### 5. Run the Streamlit demo
+
+```bash
+cd 07_Streamlit
+streamlit run app.py
+```
+
+### 6. Run the document manager
+
+Run the app from the project directory so that SQLite and storage paths resolve correctly:
+
+```bash
+cd 08_Project/doc-management
+streamlit run app/main.py
+```
+
+The application stores files and metadata under `storage/` and `data/` within the project directory.
+
+## Datasets
+
+The [`datasets`](./datasets) directory contains the House Prices: Advanced Regression Techniques dataset used for data analysis exercises.
+
+Notebooks also include or reference datasets and database files stored alongside them.
+
+## Contributing
+
+Contributions are welcome. Good ways to contribute include:
+
+- Improving notebook explanations
+- Adding exercises or examples
+- Fixing code or documentation
+- Adding a small project or dataset
+
+Please open an issue for a substantial change before submitting a pull request.
